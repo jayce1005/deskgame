@@ -176,7 +176,10 @@ try {
     const live=await (await request('https://boardgameb2b.com/products.json')).json();
     assert.deepEqual(live,local);
     const sitemap=await (await request('https://boardgameb2b.com/sitemap.xml')).text();
-    assert.equal((sitemap.match(/<url>/g)||[]).length,local.products.length+1);
+    const sitemapUrlCount=(sitemap.match(/<url>/g)||[]).length;
+    assert(sitemapUrlCount>=local.products.length+1,'Sitemap must include the homepage and every product');
+    assert.equal((sitemap.match(/<image:image>/g)||[]).length,local.products.length);
+    for(const product of local.products) assert(sitemap.includes(`https://boardgameb2b.com/products/${product.slug}`));
     assert(sitemap.includes(origin));
     const homepage=await (await request('https://boardgameb2b.com/')).text();
     assert(homepage.includes(origin)); assert(homepage.includes('searchInput')); assert(homepage.includes('pagination'));
