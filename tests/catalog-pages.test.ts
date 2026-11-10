@@ -40,7 +40,7 @@ describe("SEO catalog pages", () => {
     expect(sitemap.match(/<url>/g)).toHaveLength(catalog.products.length+21);
     expect(sitemap.match(/<image:image>/g)).toHaveLength(catalog.products.length);
     expect(sitemap).toContain('xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"');
-    expect(sitemap).toContain("<lastmod>2026-10-26</lastmod>");
+    expect(sitemap).toContain("<lastmod>2026-11-10</lastmod>");
     expect(sitemap).toContain("/products/last-call-english-drinking-card-game");
     expect(sitemap).toContain("/guides/</loc>");
     expect(sitemap).toContain("/custom-board-game-manufacturer</loc>");

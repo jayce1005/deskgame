@@ -25,7 +25,7 @@ interface CatalogData {
 }
 
 const catalog = catalogJson as CatalogData;
-const SEO_TEMPLATE_UPDATED = "2026-10-26";
+const SEO_TEMPLATE_UPDATED = "2026-11-10";
 const CONTACT_EMAIL = "boardgame_01@outlook.com";
 const CONTACT_PHONE = "+86 199 2877 7176";
 const WHATSAPP_NUMBER = "8619928777176";
@@ -190,7 +190,7 @@ export function renderProductPage(product: CatalogProduct, origin: string): stri
       </section>
       <nav class="product-resource-links" aria-label="Wholesale sourcing resources">
         <strong>Wholesale sourcing resources</strong>
-        <a href="/${/card/i.test(product.title) ? "wholesale-card-games" : "custom-board-game-manufacturer"}">${/card/i.test(product.title) ? "Wholesale card game buying guide" : "Board game manufacturing inquiry guide"}</a>
+        <a href="/${/card/i.test(product.title) ? "wholesale-card-games" : "custom-board-game-manufacturer"}">${/card/i.test(product.title) ? "Wholesale card game buying guide" : "Custom board game manufacturer guide"}</a>
         <a href="/low-moq-board-game-supplier">MOQ 1 sourcing plan</a>
         <a href="/custom-board-game-packaging">Packaging inquiry guide</a>
       </nav>

@@ -36,11 +36,11 @@ export interface LandingPage {
 export const LANDING_PAGES: LandingPage[] = [
   {
     slug: "custom-board-game-manufacturer",
-    title: "Custom Board Game Manufacturer Inquiry Guide | BoardGame B2B",
-    description: "Prepare a clear custom board game manufacturing inquiry covering components, artwork, packaging, quantities, destination and approval questions.",
-    eyebrow: "Custom board game sourcing",
-    heading: "Plan a custom board game manufacturing inquiry that can be quoted.",
-    intro: "A custom board game request needs more than a theme and a target price. Buyers should define the physical product, artwork status, packaging direction, quantities and destination before asking a supplier to confirm feasibility, pricing and timing.",
+    title: "Custom Board Game Manufacturer | Inquiry Checklist",
+    description: "Use this B2B custom board game manufacturer inquiry checklist to define components, artwork, packaging, quantities, destination and approval questions.",
+    eyebrow: "Custom board game manufacturer",
+    heading: "Custom board game manufacturer inquiry checklist for B2B buyers.",
+    intro: "A custom board game manufacturer needs more than a theme and a target price to review a project. Buyers should define the physical product, artwork status, packaging direction, quantities and destination before asking a supplier to confirm feasibility, pricing and timing.",
     checklistTitle: "Information to prepare before contacting a manufacturer",
     checklist: [
       "Working product name, audience and intended market.",
@@ -93,7 +93,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { question: "What should be included in the first message?", answer: "Send the component list, dimensions or open size questions, language, artwork status, packaging direction, quantity scenarios, destination and requested planning window." },
       { question: "Are the catalog prices custom-production prices?", answer: "No. Catalog prices are USD wholesale references for the linked existing products. A custom project requires its own confirmed quotation." },
     ],
-    updated: "2026-10-26",
+    updated: "2026-11-10",
   },
   {
     slug: "wholesale-card-games",

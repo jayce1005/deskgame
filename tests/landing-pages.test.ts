@@ -24,6 +24,16 @@ describe("commercial-intent landing pages", () => {
     }
   });
 
+  it("aligns the custom manufacturer page with its primary commercial intent", () => {
+    const page = findLandingPage("custom-board-game-manufacturer")!;
+    const html = renderLandingPage(page, origin);
+    expect(page.title).toBe("Custom Board Game Manufacturer | Inquiry Checklist");
+    expect(page.heading).toContain("Custom board game manufacturer inquiry checklist");
+    expect(page.description).toContain("B2B custom board game manufacturer");
+    expect(page.updated).toBe("2026-11-10");
+    expect(html).toContain("Custom board game manufacturer inquiry checklist for B2B buyers.");
+  });
+
   it("publishes Markdown alternates with the same factual limitations", () => {
     for (const page of LANDING_PAGES) {
       const markdown = renderLandingMarkdown(page, origin);
