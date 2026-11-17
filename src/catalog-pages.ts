@@ -25,7 +25,7 @@ interface CatalogData {
 }
 
 const catalog = catalogJson as CatalogData;
-const SEO_TEMPLATE_UPDATED = "2026-11-10";
+const SEO_TEMPLATE_UPDATED = "2026-11-17";
 const CONTACT_EMAIL = "boardgame_01@outlook.com";
 const CONTACT_PHONE = "+86 199 2877 7176";
 const WHATSAPP_NUMBER = "8619928777176";
@@ -192,7 +192,7 @@ export function renderProductPage(product: CatalogProduct, origin: string): stri
         <strong>Wholesale sourcing resources</strong>
         <a href="/${/card/i.test(product.title) ? "wholesale-card-games" : "custom-board-game-manufacturer"}">${/card/i.test(product.title) ? "Wholesale card game buying guide" : "Custom board game manufacturer guide"}</a>
         <a href="/low-moq-board-game-supplier">MOQ 1 sourcing plan</a>
-        <a href="/custom-board-game-packaging">Packaging inquiry guide</a>
+        <a href="/custom-board-game-packaging">Custom board game packaging guide</a>
       </nav>
     </main>
     <footer><a class="logo footer-logo" href="/"><img class="brand-mark" src="/logo.svg" alt="" width="38" height="38"><span class="logo-copy"><span>BOARDGAME <b>B2B</b></span><small>Factory Games. MOQ One.</small></span></a><p>Wholesale games, journals and gift products.<br>Pricing shown for reference only.</p><div class="footer-contact"><a class="whatsapp-icon-link" href="https://wa.me/${WHATSAPP_NUMBER}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/icons/whatsapp.svg" alt="" width="28" height="28">WhatsApp</a><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></div><span>© 2026 BoardGame B2B</span></footer>

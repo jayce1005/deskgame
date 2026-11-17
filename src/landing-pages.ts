@@ -280,11 +280,11 @@ export const LANDING_PAGES: LandingPage[] = [
   },
   {
     slug: "custom-board-game-packaging",
-    title: "Custom Board Game Packaging Inquiry Guide",
-    description: "Prepare a custom board game packaging inquiry covering product dimensions, components, box direction, inserts, artwork, quantities and destination.",
-    eyebrow: "Board game packaging planning",
-    heading: "Describe custom board game packaging as a complete product system.",
-    intro: "A packaging request should connect the box or container to the components it must protect and present. Buyers can use this checklist to prepare dimensions, structure questions, artwork status, quantities and delivery details for supplier confirmation.",
+    title: "Custom Board Game Packaging | B2B Inquiry Checklist",
+    description: "Plan custom board game packaging with a B2B checklist for component dimensions, box structure, inserts, artwork, quantities, destination and approvals.",
+    eyebrow: "Custom board game packaging",
+    heading: "Custom board game packaging checklist for B2B buyers.",
+    intro: "Custom board game packaging should connect the box or container to every component it must protect and present. Use this B2B checklist to prepare dimensions, structure questions, artwork status, quantities and delivery details before asking a supplier to confirm the project.",
     checklistTitle: "Packaging inquiry checklist",
     checklist: [
       "Product and component list with known dimensions.",
@@ -295,14 +295,14 @@ export const LANDING_PAGES: LandingPage[] = [
     ],
     sections: [
       {
-        heading: "Start with the contents the package must hold",
+        heading: "Plan the custom board game box around its contents",
         paragraphs: [
           "List cards, boards, tokens, dice, booklets and other pieces with known finished dimensions and counts. Explain whether the package must hold one product, a bundle or several SKU combinations.",
           "If component dimensions are not final, say so. A supplier cannot confirm a final packaging structure from exterior artwork alone.",
         ],
       },
       {
-        heading: "Separate structure from graphic artwork",
+        heading: "Separate the box structure, insert and printed artwork",
         paragraphs: [
           "Describe the intended box or package direction separately from its printed design. Identify inserts, trays, sleeves, labels or other requested elements and mark any structure that still needs confirmation.",
           "Keep structural revisions and artwork revisions clearly named. Ask which template, proof and approval steps apply to the exact proposed package.",
@@ -337,7 +337,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { question: "Do catalog prices include custom packaging?", answer: "No. Catalog prices apply to existing linked SKUs. Custom structures, artwork, inserts, labels, quantities and freight require a separate quotation." },
       { question: "What should I send with packaging artwork?", answer: "Send one clearly named artwork version, the component list, structure direction, required language, quantity scenarios, destination and a list of unresolved approval questions." },
     ],
-    updated: "2026-10-26",
+    updated: "2026-11-17",
   },
 ];
 

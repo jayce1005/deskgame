@@ -34,6 +34,16 @@ describe("commercial-intent landing pages", () => {
     expect(html).toContain("Custom board game manufacturer inquiry checklist for B2B buyers.");
   });
 
+  it("aligns the custom packaging page with B2B packaging search intent", () => {
+    const page = findLandingPage("custom-board-game-packaging")!;
+    const html = renderLandingPage(page, origin);
+    expect(page.title).toBe("Custom Board Game Packaging | B2B Inquiry Checklist");
+    expect(page.heading).toBe("Custom board game packaging checklist for B2B buyers.");
+    expect(page.description).toContain("component dimensions, box structure, inserts, artwork");
+    expect(page.updated).toBe("2026-11-17");
+    expect(html).toContain("Plan the custom board game box around its contents");
+  });
+
   it("publishes Markdown alternates with the same factual limitations", () => {
     for (const page of LANDING_PAGES) {
       const markdown = renderLandingMarkdown(page, origin);
