@@ -40,7 +40,7 @@ describe("SEO catalog pages", () => {
     expect(sitemap.match(/<url>/g)).toHaveLength(catalog.products.length+21);
     expect(sitemap.match(/<image:image>/g)).toHaveLength(catalog.products.length);
     expect(sitemap).toContain('xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"');
-    expect(sitemap).toContain("<lastmod>2026-11-17</lastmod>");
+    expect(sitemap).toContain("<lastmod>2026-11-24</lastmod>");
     expect(sitemap).toContain("/products/last-call-english-drinking-card-game");
     expect(sitemap).toContain("/guides/</loc>");
     expect(sitemap).toContain("/custom-board-game-manufacturer</loc>");
@@ -90,5 +90,12 @@ describe("SEO catalog pages", () => {
     expect(app).toContain("const PAGE_SIZE = 100");
     const wrangler = readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf8");
     expect(wrangler).toContain('"run_worker_first": true');
+  });
+
+  it("links card product pages to the private label printing checklist", () => {
+    const cardProduct = findCatalogProduct("last-call-english-drinking-card-game-for-friends-and-family-parties-125925")!;
+    const boardProduct = findCatalogProduct("casting-shadows-english-strategy-board-game-and-expansion-744615")!;
+    expect(renderProductPage(cardProduct, origin)).toContain('<a href="/private-label-card-game-printing">Private label card game printing guide</a>');
+    expect(renderProductPage(boardProduct, origin)).not.toContain("Private label card game printing guide");
   });
 });

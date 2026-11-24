@@ -158,11 +158,11 @@ export const LANDING_PAGES: LandingPage[] = [
   },
   {
     slug: "private-label-card-game-printing",
-    title: "Private Label Card Game Printing Inquiry Checklist",
-    description: "Prepare a private label card game printing inquiry with card count, dimensions, artwork, language, box direction, quantities and delivery details.",
-    eyebrow: "Private label inquiry planning",
-    heading: "Turn a private label card game idea into a clear supplier brief.",
-    intro: "Private label card game requests need a defined print and packaging scope. This page helps buyers organize the information a supplier needs to review before confirming feasibility, proofs, quantities, pricing or timing.",
+    title: "Private Label Card Game Printing | B2B Checklist",
+    description: "Plan private label card game printing with a B2B checklist for card count, dimensions, artwork, language, packaging, quantities, destination and approvals.",
+    eyebrow: "Private label card game printing",
+    heading: "Private label card game printing checklist for B2B buyers.",
+    intro: "Private label card game printing needs a defined deck, artwork and packaging scope. Use this B2B checklist to organize the information a supplier needs before confirming feasibility, proof requirements, quantities, pricing or timing.",
     checklistTitle: "Private label brief essentials",
     checklist: [
       "Card count, finished dimensions and any non-card components.",
@@ -173,21 +173,21 @@ export const LANDING_PAGES: LandingPage[] = [
     ],
     sections: [
       {
-        heading: "Specify the deck rather than only the concept",
+        heading: "Define the card deck before requesting printing",
         paragraphs: [
           "Provide the intended number of cards, finished size and any required pieces beyond the deck. State which decisions are final and which require supplier confirmation.",
           "If you are using an existing catalog product only as a format reference, identify the characteristic you are comparing. Do not assume its components, price or MOQ automatically transfer to a private label project.",
         ],
       },
       {
-        heading: "Prepare one controlled artwork package",
+        heading: "Prepare one controlled card artwork package",
         paragraphs: [
           "Separate card fronts, card backs, rules, box panels and inserts in a clearly named file set. State the current revision and who is responsible for final text and artwork approval.",
           "Ask which file formats, color settings, bleed, safe areas and proof stages need confirmation. These requirements should come from the supplier response for the exact project rather than from an unrelated product page.",
         ],
       },
       {
-        heading: "Describe packaging as part of the product",
+        heading: "Plan private label packaging with the deck",
         paragraphs: [
           "Name the intended package type and explain whether it needs an insert, tray, sleeve, label or other element. Provide dimensions when known and mark undecided structures as questions.",
           "Packaging changes can alter the quotation basis and preparation work. Keep the approved package version attached to the deck version when comparing responses.",
@@ -215,7 +215,7 @@ export const LANDING_PAGES: LandingPage[] = [
       { question: "Should artwork be complete before the first inquiry?", answer: "Not necessarily, but state the artwork status clearly and provide a stable component and packaging brief. Ask what files and approvals are required next." },
       { question: "What language information should I provide?", answer: "Identify the language required on cards, rules, packaging, labels and inserts, and keep each text version under clear revision control." },
     ],
-    updated: "2026-10-26",
+    updated: "2026-11-24",
   },
   {
     slug: "low-moq-board-game-supplier",

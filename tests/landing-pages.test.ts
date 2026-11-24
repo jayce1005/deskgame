@@ -44,6 +44,16 @@ describe("commercial-intent landing pages", () => {
     expect(html).toContain("Plan the custom board game box around its contents");
   });
 
+  it("aligns the private label page with card game printing search intent", () => {
+    const page = findLandingPage("private-label-card-game-printing")!;
+    const html = renderLandingPage(page, origin);
+    expect(page.title).toBe("Private Label Card Game Printing | B2B Checklist");
+    expect(page.heading).toBe("Private label card game printing checklist for B2B buyers.");
+    expect(page.description).toContain("card count, dimensions, artwork, language, packaging");
+    expect(page.updated).toBe("2026-11-24");
+    expect(html).toContain("Define the card deck before requesting printing");
+  });
+
   it("publishes Markdown alternates with the same factual limitations", () => {
     for (const page of LANDING_PAGES) {
       const markdown = renderLandingMarkdown(page, origin);
