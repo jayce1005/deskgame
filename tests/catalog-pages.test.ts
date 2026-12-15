@@ -74,7 +74,7 @@ describe("SEO catalog pages", () => {
     expect(homepage).toContain('name="twitter:title"');
     expect(homepage).toContain('type="application/ld+json"');
     expect(homepage).toContain("Factory Games. MOQ One.");
-    expect(homepage).toContain("MOQ is always 1");
+    expect(homepage).toContain("Public catalog products start at one unit");
     expect(homepage).toContain('id="contact"');
     expect(homepage).toContain("https://wa.me/8619928777176");
     expect(homepage).toContain("boardgame_01@outlook.com");

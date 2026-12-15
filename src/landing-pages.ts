@@ -274,9 +274,10 @@ export const LANDING_PAGES: LandingPage[] = [
     faqs: [
       { question: "Does MOQ 1 mean this is a retail checkout site?", answer: "No. BoardGame B2B is an inquiry site. The public catalog starts at one unit, while availability, final pricing, packaging, freight and terms are confirmed offline." },
       { question: "Can I request several different products at MOQ 1?", answer: "You can send several product links, but list each exact SKU and quantity separately so the sales team can confirm the request." },
+      { question: "What minimum quantity applies if I need my own artwork or packaging?", answer: "MOQ 1 applies to existing products in the public catalog. For a custom project, send the requested changes, intended quantities and destination so the sales team can confirm the project's minimum quantity and prepare a separate quote." },
       { question: "Is the displayed price the delivered price?", answer: "No. It is a USD wholesale reference for the product. Freight and final commercial terms are confirmed separately." },
     ],
-    updated: "2026-10-26",
+    updated: "2026-12-15",
   },
   {
     slug: "custom-board-game-packaging",
